@@ -2,6 +2,11 @@
 
 Trabalho final de Visão Computacional.
 
+## Alunos
+
+DANIEL NOLETO DE OLIVEIRA - 202200501
+HUGO ALEX SANDER OLIVEIRA ARAUJO - 202206971
+
 ## Objetivo
 
 Rastrear pela webcam, em tempo real, um objeto de cor forte, usando segmentação por cor e técnicas clássicas de Visão Computacional.
